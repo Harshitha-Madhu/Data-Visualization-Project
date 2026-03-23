@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neural Galaxy Visualization</title>
+    <link rel="icon" href="data:;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="controls">
+        <h1>Neural Galaxy</h1>
+        <p>Click Stars to Expand | Click Planets for Details</p>
+    </div>
+
+    <div id="sidebar" class="hidden">
+        <button id="close-btn">×</button>
+        <div id="sidebar-content">
+            <h2 id="node-name">Node Name</h2>
+            <p id="node-type" class="badge">Type</p>
+            <hr>
+            <p id="node-desc">Information about this part of the galaxy goes here...</p>
+            <div id="node-stats">
+                <small>Connected to: <span id="node-connections">0</span> nodes</small>
+            </div>
+        </div>
+    </div>
+    
+    <svg id="galaxy"></svg>
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
